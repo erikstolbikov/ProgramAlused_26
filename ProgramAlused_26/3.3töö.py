@@ -1,29 +1,31 @@
-print("*** Arvu numbrid ***")  # Parandatud jutumärkide viga
+print("*** Arvu numbrid ***")
 print()
 
 while True:
     try:
-        arv = abs(int(input("Sisesta täisarv => ")))  # Lisatud puuduv sulg
+        arv = abs(int(input("Sisesta täisarv => ")))
         break
-    except ValueError:  # Lisatud puuduv koolon
+    except ValueError:
         print("See ei ole täisarv")
 
-if arv == 0:  # = asemel ==, sest võrdleme väärtust
+if arv == 0:
     print("Nulliga pole mõtet midagi teha")
 else:
     kogus = 0
-    summa = 0  # == asemel =, sest anname muutujale väärtuse
-    suurim = 0  # Lisatud suurima numbri leidmiseks
+    summa = 0
+    suurim = 0
     b = arv
 
     while b > 0:
         number = b % 10
-        summa += number  # =+ asemel +=, et liita numbreid summale
+        summa += number
         kogus += 1
-        if number > suurim:
-            suurim = number  # Uuendame suurimat numbrit
-        b = b // 10  # Taandame arvu ühe numbri võrra
 
-    print("Arvus on", kogus, "numbrit")  # Lisatud puuduv koma
+        if number > suurim:
+            suurim = number
+
+        b = b // 10
+
+    print("Arvus on", kogus, "numbrit")
     print("Numbrite summa:", summa)
     print("Suurim number:", suurim)
