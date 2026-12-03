@@ -82,3 +82,25 @@ for ost in tooted:
         arve.append((ost, kogus, hinnad[tooted.index(ost)], summa))
 
 print("Tðekk:")
+
+# 2. Hinded
+# Antud on hinnete list. Väljasta hinnete arv, keskmine (kaks komakohta),
+# parim ja halvim hinne ning mitu viit on.
+
+hinnete_list = []
+
+for i in range(1, 6):
+    while True:
+        hinne = input(f"Sisesta {i}. hinne (1-5): ")
+
+        if hinne.isdigit() and 1 <= int(hinne) <= 5:
+            hinnete_list.append(int(hinne))
+            break
+        else:
+            print("Palun sisesta hinne vahemikus 1 kuni 5.")
+
+print("Hinnete arv:", len(hinnete_list))
+print(f"Keskmine hinne: {sum(hinnete_list) / len(hinnete_list):.2f}")
+print("Parim hinne:", max(hinnete_list))
+print("Halvim hinne:", min(hinnete_list))
+print("Viite arv:", hinnete_list.count(5))
