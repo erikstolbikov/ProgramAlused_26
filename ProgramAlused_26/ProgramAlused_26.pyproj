@@ -34,8 +34,10 @@
     </Interpreter>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="class1.py" />
     <Compile Include="module1.py" />
     <Compile Include="module2.py" />
+    <Compile Include="module3.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="NewFolder1\" />
