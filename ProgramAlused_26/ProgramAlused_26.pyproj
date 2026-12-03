@@ -34,7 +34,7 @@
     </Interpreter>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="class1.py" />
+    <Compile Include="3.2 töö.py" />
     <Compile Include="module1.py" />
     <Compile Include="module2.py" />
     <Compile Include="module3.py" />
